@@ -34,6 +34,7 @@ A curated list of hands‑on MLOps resources. Everything here is tested by actua
 |----------|-------|
 | [LLMOps for Beginners](https://mlopslab.org/llmops-for-beginners-a-complete-guide-to-deploying-and-monitoring-llms-in-production-2026/) | Complete guide to deploying and monitoring LLMs |
 | [LLM Observability Guide](https://mlopslab.org/llm-observability/) | Metrics, traces, logs, tools, and Python implementation |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. |
 
 ---
 
